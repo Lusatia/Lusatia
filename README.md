@@ -15,16 +15,16 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-# What I'm currently doing!
+### What I'm currently doing!
 - Assisting in researching relations between ML agents and humans
 
-# What I'm currently good at!
+### What I'm currently good at!
 - Python
 - Java
 - C++
 - SQL
   
-# What I'm currently studying!
+### What I'm currently studying!
 - Data structures
 - Information retrieval
 - Software testing
